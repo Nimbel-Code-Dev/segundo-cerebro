@@ -1,0 +1,7 @@
+{
+  "name": "nimbel-segundo-cerebro",
+  "owner": { "name": "Nimbel Code" },
+  "plugins": [
+    { "name": "segundo-cerebro", "source": "./plugin", "description": "Base de conocimiento de la empresa, mantenida con IA en su propia carpeta de documentos." }
+  ]
+}

@@ -1,0 +1,9 @@
+   Abre una conversación en la pestaña Code y pega este mensaje:
+
+      Instala el plugin «segundo-cerebro» de Nimbel Code con estos comandos:
+      claude plugin marketplace add https://github.com/Nimbel-Code-Dev/segundo-cerebro.git
+      claude plugin install segundo-cerebro@nimbel-segundo-cerebro
+      Si no encuentras «claude», usa el programa de la variable CLAUDE_CODE_EXECPATH.
+
+   Te pedirá permiso: acéptalo. No necesitas cuenta de GitHub.
+   Si el ordenador pide instalar Git, instálalo y repite el mensaje.

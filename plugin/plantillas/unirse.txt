@@ -1,0 +1,42 @@
+CÓMO UNIRTE AL SEGUNDO CEREBRO DE {{EMPRESA}}
+
+Es la base de conocimiento de la empresa. Cuando te unas, tu IA responderá
+con la información de la empresa y sabrá quién eres.
+
+Creada por {{CREADOR}}. Instrucciones del {{FECHA}}.
+
+
+ANTES DE EMPEZAR
+
+- Necesitas Claude en el ordenador, con un plan de pago, y usar la pestaña Code.
+- Tienes que ver esta carpeta en tu ordenador, no solo en el navegador:
+      {{CARPETA}}
+  Si solo la ves en la web, sincronízala o añade un acceso directo a tu unidad.
+  Si no sabes cómo, pregunta a quien lleve la informática.
+
+
+PASOS
+
+1. Instala el plugin «segundo-cerebro».
+{{INSTALAR}}
+2. Abre una conversación nueva en la pestaña Code.
+
+3. Copia y pega este mensaje:
+
+      Quiero unirme al segundo cerebro de {{EMPRESA}}, que ya existe.
+      Está en la carpeta «{{CARPETA}}».
+
+4. Di quién eres y responde a las preguntas. Serán pocas: la base ya está hecha.
+
+
+QUÉ ES COMÚN Y QUÉ ES TUYO
+
+- Lo que hay en esta carpeta lo ve todo el que pueda abrirla.
+- Tu perfil y tu forma de trabajar se guardan solo en tu ordenador.
+
+
+SI ALGO FALLA
+
+- «No encuentro la base»: la carpeta no está sincronizada en tu ordenador.
+- Te ofrece crear una base nueva: di que no. Ya existe y es esta.
+- Te llama por otro nombre: díselo y lo cambia.
