@@ -61,8 +61,12 @@ Máximo 8 preguntas, saltando lo ya confirmado:
 4. Cómo quiere trabajar: respuestas cortas o detalladas, opciones o una recomendación, cuándo avisar.
 5. Quién más lo usará.
 6. Qué no se debe decir o prometer nunca a un cliente.
-7. Dónde guarda la empresa sus documentos.
-8. Qué no se puede tocar ni leer.
+7. Dónde guarda la empresa sus documentos y qué carpetas puedes usar.
+8. Qué no debe entrar nunca en la base (nóminas, expedientes de personal, salud, bancos…) y en qué carpetas está.
+
+La 7 y la 8 se preguntan siempre, antes de listar o abrir documentos. Solo usas las carpetas que autorice: lo que no haya nombrado queda fuera. Si necesita ayuda para elegir, enseña solo los nombres del primer nivel.
+
+Los permisos los pone la empresa, no tú. Si una carpeta de la 8 está a tu alcance, también por un conector, dilo y recomienda quitarla de ahí antes de seguir: sacarla de la carpeta que usas, no sincronizarla en este ordenador o conectar una cuenta que no la vea. Que tú no la abras es una segunda barrera, no un sustituto. No cambies permisos ni muevas nada.
 
 Localiza tú la carpeta de documentos. macOS: `~/Library/CloudStorage/`, `~/Dropbox`, `/Volumes/`. Windows: `$OneDrive`, `$OneDriveCommercial`, `~/Dropbox`, unidades de red y de Google Drive. Mira también las carpetas de trabajo de la sesión. Confirma la ruta exacta. Si solo la usan por el navegador, hay que instalar antes la aplicación de escritorio de ese servicio: para aquí.
 
@@ -70,7 +74,7 @@ Comprueba con `base.sh buscar "<carpeta elegida>"` que no haya ya una base dentr
 
 ## 4. Leer los documentos
 
-1. Lista nombres sin abrir. Excluye lo indicado y, aunque no lo hayan dicho, lo que parezca nóminas, salud, contraseñas o datos bancarios; menciónalo.
+1. Lista nombres sin abrir, solo dentro de las carpetas autorizadas. Las excluidas no se listan, abren, buscan ni resumen, tampoco con un conector. Excluye además, aunque no lo hayan dicho, lo que parezca nóminas, salud, contraseñas o datos bancarios; menciónalo.
 2. Abre como mucho 15: presentación, servicios, precios, procesos, plantillas. Prioriza los recientes. Los `.gdoc`, `.gsheet` y `.gslides` son accesos directos sin contenido: léelos con el conector de Google Drive; si no está conectado, pide que lo conecten.
 3. Si hay `borrador-nimbel.md`, úsalo como punto de partida.
 4. Tono: con permiso, lee unos 30 correos enviados (conector o carpeta). Sin correo, pide 5 textos suyos. Extrae trato, saludo, despedida, longitud, expresiones y lo que nunca escribe, sin datos de terceros. Es el tono de esta persona, no el de la empresa: pregunta qué reglas valen para todos. Esas van a `empresa/tono.md`; el resto, a su perfil.
@@ -84,7 +88,7 @@ Un solo mensaje, en lenguaje llano, con:
 - **Dónde**: ruta de la carpeta, y que quien pueda abrirla podrá leer la base. El perfil personal no va ahí: va a las instrucciones personales de su IA, en este ordenador.
 - **Con qué empieza**: qué información entra y de dónde sale. Enseña el texto del perfil y las reglas de tono con una respuesta de prueba.
 - **Cómo se actualiza**: propongo apuntar lo importante cuando salga, solo escribo con un sí, y una revisión al mes.
-- **Qué queda fuera** y qué falta por confirmar.
+- **Qué carpetas uso y cuáles no entran nunca**, y qué falta por confirmar.
 
 Acaba preguntando si lo montas así. Ajusta hasta tener un sí claro.
 
@@ -130,11 +134,14 @@ fuente: <ruta relativa a la carpeta de documentos, o «Nombre, AAAA-MM-DD» si l
 ## Documentos de la empresa
 Raíz: `..`
 - `<ruta relativa>`: <qué contiene y cuándo abrirlo>
+## Carpetas autorizadas
+- `<ruta relativa>`
 ## No consultar
-- `<ruta>`: <motivo>
+- `<ruta>`
 ```
 
 - Los documentos originales no se copian, mueven ni cambian, y mandan sobre la base. Precios y cifras que cambian: aquí solo se dice dónde están.
+- Las dos últimas secciones van siempre, aunque «No consultar» quede en «Nada indicado». De una carpeta excluida se apunta solo la ruta, nunca qué contiene.
 - Rutas siempre relativas: en otro ordenador la raíz es distinta.
 - Nada en primera persona: la base la leen varios. «Lucía decidió», no «he decidido».
 - Nada de la memoria personal entra en esta carpeta. Lo de la empresa que venga de la memoria entra solo si se ha confirmado.

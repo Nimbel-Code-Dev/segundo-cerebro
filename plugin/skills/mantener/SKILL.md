@@ -15,9 +15,9 @@ Primero informa, después corrige solo lo aceptado.
    - Duplicados y temas mezclados en un mismo archivo.
    - `pendientes.md`: qué se puede cerrar ya. Enseña primero lo que espera la confirmación de la persona con la que hablas; solo el responsable del área lo pasa a `vigente`.
    - Textos en primera persona: pásalos a tercera con el nombre, si consta.
-   - Documentos nuevos en la raíz que el índice debería señalar.
+   - Documentos nuevos en «Carpetas autorizadas» que el índice debería señalar.
 3. Clasifica: **error** (la fuente dice otra cosa), **duda** (falta que alguien decida), **orden** (índice, enlaces, cabeceras). Que algo no aparezca no es una contradicción.
 4. Presenta una tabla: qué pasa, dónde, qué propones. Errores primero, máximo 10 filas. Haz una pregunta por cada duda; no decidas tú.
-5. Con el sí, aplica siguiendo los pasos 7 a 9 de `contribuir`. En un `CONFLICTO`, une las dos versiones, confirma el resultado y mueve la copia a `_historial/`; no la borres.
+5. Con el sí, aplica siguiendo los pasos 2 y 8 a 10 de `contribuir`. En un `CONFLICTO`, une las dos versiones, confirma el resultado y mueve la copia a `_historial/`; no la borres.
 
 Cierra con cuántas cosas se han corregido y cuáles quedan pendientes y de quién.

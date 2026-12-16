@@ -30,6 +30,10 @@ claude plugin update segundo-cerebro@nimbel-segundo-cerebro
 Si no encuentras «claude», usa el programa de la variable CLAUDE_CODE_EXECPATH.
 ```
 
+## Qué carpetas usa
+
+Solo las que autorices al empezar. Los permisos los pone tu empresa: lo delicado, como las nóminas, mejor en una carpeta a la que la IA no tenga acceso. Además, el plugin tiene la instrucción de no abrir ni indexar las carpetas excluidas y de no guardar nada de ellas en la base.
+
 ## Dónde se guarda la información
 
 La base está en la carpeta de tu empresa y tu perfil, en tu ordenador. Este repositorio solo contiene el plugin.
