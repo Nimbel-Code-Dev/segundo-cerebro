@@ -30,6 +30,8 @@ PASOS
    Con tus respuestas se crea tu perfil.
 
 5. Elige qué documentos de tu área quieres aportar. Puedes dejarlo para otro día.
+   Si alguno solo está en tu ordenador, te propondrá copiarlo a la carpeta de
+   la empresa. El tuyo no se mueve ni se borra.
    Lo que aportes lo podrá leer todo el que tenga acceso a la base.
 
 

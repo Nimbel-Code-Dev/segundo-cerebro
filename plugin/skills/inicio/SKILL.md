@@ -31,7 +31,7 @@ Siempre primero, antes de hablar de la memoria. Hay una sola base por empresa.
 6. Di qué hay ya de su área en la base y pregunta qué documentos suyos quiere aportar, ahora o más adelante. Si es más adelante, pasa al cierre. Si es ahora:
    - Valen las reglas de las preguntas 7 y 8 y los puntos 1, 2 y 6 del paso 4. Lo que ya está en «No consultar» sigue fuera.
    - Si un documento no está en «Carpetas autorizadas», pregunta si puede verlo todo el equipo. Sin un sí claro, no entra. Con un sí, autoriza solo lo que haya elegido.
-   - Enseña en un solo mensaje qué añadirías y dónde. Con su sí, usa `contribuir`: lo de un área que lleva otra persona queda `por-confirmar`. Los originales no se copian ni se mueven.
+   - Enseña en un solo mensaje qué añadirías y dónde. Con su sí, usa `contribuir`: lo de un área que lleva otra persona queda `por-confirmar`, y lo que solo tenga en su ordenador se copia a la carpeta de la empresa si acepta («Si aporta un documento»).
 7. Cierra con el paso 8. No cambies nada más de la base.
 
 ## 1. Permiso
@@ -146,7 +146,7 @@ Raíz: `..`
 - `<ruta>`
 ```
 
-- Los documentos originales no se copian, mueven ni cambian, y mandan sobre la base. Precios y cifras que cambian: aquí solo se dice dónde están.
+- Los documentos originales no se mueven ni cambian, y mandan sobre la base. Solo se copia a la carpeta de la empresa, con un sí, el que aporte una persona y no esté allí («Si aporta un documento» de `contribuir`). Precios y cifras que cambian: aquí solo se dice dónde están.
 - Las dos últimas secciones van siempre, aunque «No consultar» quede en «Nada indicado». De una carpeta excluida se apunta solo la ruta, nunca qué contiene.
 - Rutas siempre relativas: en otro ordenador la raíz es distinta.
 - Nada en primera persona: la base la leen varios. «Lucía decidió», no «he decidido».

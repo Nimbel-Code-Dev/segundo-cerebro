@@ -16,6 +16,16 @@ description: Añade o corrige algo en la base de conocimiento de la empresa. Ús
 9. Cambia solo lo necesario. Actualiza `actualizado` y `fuente` («Nombre, AAAA-MM-DD»). Si es nuevo, añádelo al índice. Añade al final de `wiki/registro.md`: `## [AAAA-MM-DD] alta|cambio|correccion | tema`, y debajo qué cambió, por qué y quién lo dijo.
 10. Si una página de la wiki usa como fuente lo que has cambiado, di cuál y ofrece actualizarla. `base.sh revisar`. Corrige lo que hayas causado tú; lo demás, solo menciónalo.
 
+## Si aporta un documento
+
+La base enlaza documentos que el equipo pueda abrir. Si el que aporta ya está en la carpeta de documentos de la empresa, enlázalo ahí. Si solo lo tiene esa persona (su ordenador, un adjunto), propón copiarlo:
+
+1. Pasa antes la comprobación del paso 2. Lo que no puede entrar en la base tampoco se copia.
+2. Busca en «Carpetas autorizadas» si ya hay uno con el mismo nombre o sobre lo mismo. Si lo hay, enseña los dos con su fecha y pregunta cuál vale. Nunca sobrescribas: si hay que guardar los dos, usa otro nombre.
+3. Propón la subcarpeta, dentro de «Carpetas autorizadas» y nunca dentro de la base, y di que lo podrá abrir todo el que tenga acceso a ella. Espera un sí.
+4. Copia con `cp -n` y comprueba con `cmp` que las dos copias son iguales. No muevas, cambies ni borres el de la persona.
+5. Usa la copia como `fuente` y di dónde ha quedado. Si no quiere copiarlo, la fuente es «Nombre, AAAA-MM-DD» y avisa de que el equipo no podrá abrir el original.
+
 No guardes contraseñas, claves, datos bancarios ni de salud, datos personales de clientes, ni sueldos, nóminas, contratos laborales, bajas o evaluaciones de personas. Si vienen en el texto, omítelos y dilo.
 
 Cierra en una línea: qué ha quedado apuntado y dónde.
