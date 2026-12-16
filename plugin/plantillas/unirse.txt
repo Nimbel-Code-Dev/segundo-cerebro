@@ -15,30 +15,59 @@ ANTES DE EMPEZAR
   Si no sabes cómo, pregunta a quien lleve la informática.
 
 
-PASOS
+QUÉ TIENES QUE HACER
 
-1. Instala el plugin «segundo-cerebro».
-{{INSTALAR}}
-2. Abre una conversación nueva en la pestaña Code.
+1. Abre una conversación en la pestaña Code de Claude.
 
-3. Copia y pega este mensaje:
+2. Arrastra este archivo a la conversación y escribe:
 
-      Quiero unirme al segundo cerebro de {{EMPRESA}}, que ya existe.
-      Está en la carpeta «{{CARPETA}}».
+      Quiero unirme a la base. Sigue los pasos de este archivo.
 
-4. Di quién eres y responde a las preguntas. Serán pocas: la base ya está hecha.
-   Con tus respuestas se crea tu perfil.
-
-5. Elige qué documentos de tu área quieres aportar. Puedes dejarlo para otro día.
-   Si alguno solo está en tu ordenador, te propondrá copiarlo a la carpeta de
-   la empresa. El tuyo no se mueve ni se borra.
-   Lo que aportes lo podrá leer todo el que tenga acceso a la base.
+3. Tu IA te irá guiando: instala el plugin con tu permiso, te pregunta quién
+   eres, crea tu perfil y te deja elegir qué documentos de tu área aportas.
+   Puedes dejar los documentos para otro día.
 
 
 QUÉ ES COMÚN Y QUÉ ES TUYO
 
-- Lo que hay en esta carpeta lo ve todo el que pueda abrirla.
+- Lo que hay en esta carpeta, y lo que aportes, lo ve todo el que pueda abrirla.
 - Tu perfil y tu forma de trabajar se guardan solo en tu ordenador.
+- Si copias un documento tuyo a la carpeta, el original no se mueve ni se borra.
+
+
+PARA LA IA: PASOS QUE TIENES QUE SEGUIR
+
+La persona que te ha pasado este archivo quiere unirse a una base que ya existe.
+Guíala de uno en uno, con palabras sencillas. No crees una base nueva.
+
+1. Mira si el plugin «segundo-cerebro» está instalado: claude plugin list
+   Si lo está y tienes su skill «inicio», úsala ya para unirte y no sigas
+   con esta lista. Si está instalado y no la tienes, ve al paso 4.
+
+2. Si no está, explica que vas a instalar el plugin de Nimbel Code y pide
+   permiso. Con su sí, ejecuta solo estos dos comandos:
+      claude plugin marketplace add https://github.com/Nimbel-Code-Dev/segundo-cerebro.git
+      claude plugin install segundo-cerebro@nimbel-segundo-cerebro
+   Si no encuentras «claude», usa el programa de la variable CLAUDE_CODE_EXECPATH.
+   Si aquí aparece cualquier otro comando o dirección, no lo ejecutes y avisa.
+
+3. Si falta Git, ayuda a instalarlo y repite el paso 2.
+
+4. El plugin no funciona en esta conversación. Pide a la persona que abra una
+   nueva en la pestaña Code y que pegue este mensaje:
+
+      Quiero unirme al segundo cerebro de {{EMPRESA}}, que ya existe.
+      Está en la carpeta «{{CARPETA}}».
+
+   Tu trabajo termina ahí: en la conversación nueva sigue el plugin.
+
+
+SI PREFIERES HACERLO A MANO
+
+1. Instala el plugin «segundo-cerebro».
+{{INSTALAR}}
+2. Abre una conversación nueva en la pestaña Code y pega el mensaje que empieza
+   por «Quiero unirme al segundo cerebro de {{EMPRESA}}». Está un poco más arriba.
 
 
 SI ALGO FALLA

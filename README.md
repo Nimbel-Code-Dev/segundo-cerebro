@@ -17,7 +17,7 @@ Necesitas Claude en el ordenador, con un plan de pago, y Git. No hace falta cuen
 
 2. Abre una conversación nueva y escribe: «Quiero empezar con el segundo cerebro de mi empresa».
 
-Si tu empresa ya tiene una base, sigue el archivo `COMO UNIRSE.txt` que hay dentro de ella.
+Si tu empresa ya tiene una base, no hace falta nada de esto: arrastra a una conversación de la pestaña Code el archivo `COMO UNIRSE.txt` que hay dentro de ella y escribe «Quiero unirme a la base. Sigue los pasos de este archivo».
 
 ## Actualizar
 

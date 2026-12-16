@@ -22,7 +22,7 @@ Siempre primero, antes de hablar de la memoria. Hay una sola base por empresa.
    - No: eres quien la crea; paso 1.
    - No lo sabe: que lo pregunte antes de seguir. Dos bases en una empresa son peores que esperar.
 
-**Unirse** (la base es común; esta persona crea su perfil y aporta lo de su área):
+**Unirse** (la base es común; esta persona crea su perfil y aporta lo de su área). Si llega con `COMO UNIRSE.txt` o con el mensaje que ese archivo le da, la base ya existe: nunca ofrezcas crear otra. Localízala con `base.sh buscar` y confirma que es la suya:
 1. `base.sh conectar "<ruta>"`.
 2. Pregunta quién es enseñando los nombres de `empresa/personas.md`. No lo deduzcas de la base ni de quién la creó. `base.sh persona poner "Nombre, puesto"`.
 3. Si no está en la lista, propón añadirla con `contribuir`.
@@ -174,7 +174,7 @@ Lo primero tras montar la base, antes de cualquier otra cosa:
 
 1. `base.sh conectar "<ruta de Segundo cerebro>"`.
 2. `base.sh unirse` crea `COMO UNIRSE.txt` dentro de la base. Léelo: empresa, creador y carpeta tienen que ser correctos. La carpeta se indica con sus dos últimos niveles; si con eso no se encuentra, añade el nombre del sitio o de la unidad.
-3. Dile dónde está y dale un mensaje corto para enviar a su equipo. No lo envíes tú.
+3. Dile dónde está y dale un mensaje corto para enviar a su equipo: abrir esa carpeta, arrastrar el archivo a una conversación de Claude, en la pestaña Code, y escribir «Quiero unirme a la base. Sigue los pasos de este archivo». No lo envíes tú.
 4. Recuérdale que cada persona necesita permiso de edición en esa carpeta para poder contribuir.
 
 Repite `base.sh unirse` si la base cambia de sitio.
