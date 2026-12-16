@@ -22,12 +22,17 @@ Siempre primero, antes de hablar de la memoria. Hay una sola base por empresa.
    - No: eres quien la crea; paso 1.
    - No lo sabe: que lo pregunte antes de seguir. Dos bases en una empresa son peores que esperar.
 
-**Unirse** (la base es común; esta persona solo se incorpora):
+**Unirse** (la base es común; esta persona crea su perfil y aporta lo de su área):
 1. `base.sh conectar "<ruta>"`.
 2. Pregunta quién es enseñando los nombres de `empresa/personas.md`. No lo deduzcas de la base ni de quién la creó. `base.sh persona poner "Nombre, puesto"`.
 3. Si no está en la lista, propón añadirla con `contribuir`.
 4. Con permiso, mira su memoria (paso 2) solo para su perfil. Lo que sepa de la empresa y no esté en la base se propone con `contribuir`, no se escribe.
-5. Saca su tono propio (paso 4.4), pregunta cómo quiere trabajar, propón su perfil (paso 6.2) y pasa al cierre. No cambies nada más de la base.
+5. Saca su tono propio (paso 4.4), pregunta cómo quiere trabajar y propón su perfil con el origen de cada línea. Con su sí, guárdalo (paso 6.2) y di que solo está en su ordenador.
+6. Di qué hay ya de su área en la base y pregunta qué documentos suyos quiere aportar, ahora o más adelante. Si es más adelante, pasa al cierre. Si es ahora:
+   - Valen las reglas de las preguntas 7 y 8 y los puntos 1, 2 y 6 del paso 4. Lo que ya está en «No consultar» sigue fuera.
+   - Si un documento no está en «Carpetas autorizadas», pregunta si puede verlo todo el equipo. Sin un sí claro, no entra. Con un sí, autoriza solo lo que haya elegido.
+   - Enseña en un solo mensaje qué añadirías y dónde. Con su sí, usa `contribuir`: lo de un área que lleva otra persona queda `por-confirmar`. Los originales no se copian ni se mueven.
+7. Cierra con el paso 8. No cambies nada más de la base.
 
 ## 1. Permiso
 

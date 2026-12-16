@@ -27,6 +27,10 @@ PASOS
       Está en la carpeta «{{CARPETA}}».
 
 4. Di quién eres y responde a las preguntas. Serán pocas: la base ya está hecha.
+   Con tus respuestas se crea tu perfil.
+
+5. Elige qué documentos de tu área quieres aportar. Puedes dejarlo para otro día.
+   Lo que aportes lo podrá leer todo el que tenga acceso a la base.
 
 
 QUÉ ES COMÚN Y QUÉ ES TUYO
