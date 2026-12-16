@@ -1,6 +1,6 @@
 {
   "name": "segundo-cerebro",
   "description": "Base de conocimiento de la empresa: la carga en cada sesión, responde con ella, la amplía y la mantiene al día.",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "author": { "name": "Nimbel Code" }
 }

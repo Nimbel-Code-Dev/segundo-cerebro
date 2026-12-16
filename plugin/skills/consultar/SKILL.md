@@ -1,6 +1,6 @@
 ---
 name: consultar
-description: Responde con la base de conocimiento y los documentos de la empresa, citando el origen. Úsala ante cualquier pregunta o encargo que dependa de la empresa (clientes, servicios, precios, procesos, responsables, decisiones, tono), aunque no mencionen la base.
+description: Responde con la base de conocimiento y los documentos de la empresa, citando el origen. Úsala ante cualquier pregunta o encargo que dependa de la empresa (clientes, servicios, precios, procesos, responsables, decisiones, marca), aunque no mencionen la base.
 ---
 
 # Consultar

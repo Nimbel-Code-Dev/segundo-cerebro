@@ -77,8 +77,9 @@ Comprueba con `base.sh buscar "<carpeta elegida>"` que no haya ya una base dentr
 1. Lista nombres sin abrir, solo dentro de las carpetas autorizadas. Las excluidas no se listan, abren, buscan ni resumen, tampoco con un conector. Excluye además, aunque no lo hayan dicho, lo que parezca nóminas, salud, contraseñas o datos bancarios; menciónalo.
 2. Abre como mucho 15: presentación, servicios, precios, procesos, plantillas. Prioriza los recientes. Los `.gdoc`, `.gsheet` y `.gslides` son accesos directos sin contenido: léelos con el conector de Google Drive; si no está conectado, pide que lo conecten.
 3. Si hay `borrador-nimbel.md`, úsalo como punto de partida.
-4. Tono: con permiso, lee unos 30 correos enviados (conector o carpeta). Sin correo, pide 5 textos suyos. Extrae trato, saludo, despedida, longitud, expresiones y lo que nunca escribe, sin datos de terceros. Es el tono de esta persona, no el de la empresa: pregunta qué reglas valen para todos. Esas van a `empresa/tono.md`; el resto, a su perfil.
-5. Contradicciones entre documentos, o entre un documento y la memoria: pregunta cuál vale. No elijas tú.
+4. Tono propio: con permiso, lee unos 30 correos enviados (conector o carpeta). Sin correo, pide 5 textos suyos. Extrae trato, saludo, despedida, longitud, expresiones y lo que nunca escribe, sin datos de terceros. Va entero a su perfil, nunca a la base.
+5. Marca: las reglas comunes de cómo habla la empresa salen de su guía de marca, si la hay, y de lo que la persona diga que vale para todos, como lo que no se promete. No las deduzcas de sus correos. Van a `empresa/marca.md`; si no hay ninguna, no crees el archivo.
+6. Contradicciones entre documentos, o entre un documento y la memoria: pregunta cuál vale. No elijas tú.
 
 ## 5. Proponer el plan
 
@@ -86,7 +87,7 @@ Un solo mensaje, en lenguaje llano, con:
 - **Qué he entendido**: 3 líneas.
 - **Estructura**: solo las áreas que usará, con una línea de cada una. Nada vacío «por si acaso».
 - **Dónde**: ruta de la carpeta, y que quien pueda abrirla podrá leer la base. El perfil personal no va ahí: va a las instrucciones personales de su IA, en este ordenador.
-- **Con qué empieza**: qué información entra y de dónde sale. Enseña el texto del perfil y las reglas de tono con una respuesta de prueba.
+- **Con qué empieza**: qué información entra y de dónde sale. Enseña aparte el texto del perfil, con el origen de cada línea (memoria, preguntas o correos), y las reglas de marca. Añade una respuesta de prueba.
 - **Cómo se actualiza**: propongo apuntar lo importante cuando salga, solo escribo con un sí, y una revisión al mes.
 - **Qué carpetas uso y cuáles no entran nunca**, y qué falta por confirmar.
 
@@ -102,7 +103,7 @@ Segundo cerebro/
 ├── empresa/
 │   ├── empresa.md         qué hace, para quién, servicios, vocabulario
 │   ├── personas.md        nombre, puesto, de qué se encarga y de qué áreas responde; nada más
-│   └── tono.md            reglas comunes a toda la empresa, hasta 10, con ejemplo
+│   └── marca.md           reglas comunes de cómo habla la empresa y qué no promete, hasta 10, con ejemplo
 ├── <área>/                ventas, operaciones… una por área acordada
 │   └── <tarea>.md         cuándo, pasos, fuentes, criterio de bien hecho, qué revisa una persona
 ├── decisiones/            AAAA-MM-DD-tema.md: qué, por qué, quién, qué cambia
